@@ -1,6 +1,6 @@
-# Minimal Flask App
+# Minimal MCP Server
 
-A simple Flask application with a single route.
+A minimal Model Context Protocol (MCP) server built with Python.
 
 ## Setup
 
@@ -9,14 +9,13 @@ A simple Flask application with a single route.
    pip install -r requirements.txt
    ```
 
-2. Run the app:
+2. Run the server:
    ```bash
-   python app.py
+   python server.py
    ```
-
-3. Open your browser and go to `http://127.0.0.1:5000`
 
 ## What it does
 
-- Serves a simple "Hello, World!" message at the root URL
-- Runs in debug mode for development
+- Provides a simple `echo` tool that returns whatever text you send it
+- Uses the `fastmcp` library for minimal setup
+- Communicates via stdio (standard input/output) by default
